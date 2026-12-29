@@ -1,0 +1,17 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>YOLO - 标签 - 丁瑞</title>
+        <link>https://Doormandd.github.io/zh-cn/tags/yolo/</link>
+        <description>YOLO - 标签 - 丁瑞</description>
+        <generator>Hugo -- gohugo.io</generator><language>zh-cn</language><managingEditor>dr028118@outlook.com (Rui Ding)</managingEditor>
+            <webMaster>dr028118@outlook.com (Rui Ding)</webMaster><lastBuildDate>Sun, 12 Oct 2025 20:09:10 &#43;0800</lastBuildDate><atom:link href="https://Doormandd.github.io/zh-cn/tags/yolo/" rel="self" type="application/rss+xml" /><item>
+    <title>YOLO&#43;DeepSORT&#43;Hunyuan3D 实现无人机实时目标跟踪项目</title>
+    <link>https://Doormandd.github.io/zh-cn/posts/yolo-deepsort-hunyuan3d-drone-tracking/</link>
+    <pubDate>Sun, 12 Oct 2025 20:09:10 &#43;0800</pubDate>
+    <author>Rui Ding</author>
+    <guid>https://Doormandd.github.io/zh-cn/posts/yolo-deepsort-hunyuan3d-drone-tracking/</guid>
+    <description><![CDATA[<h2 id="项目概述">项目概述</h2>
+<p>本项目实现了一个实时无人机目标跟踪系统，结合了多种最先进的计算机视觉技术。系统能够实时处理来自无人机的视频帧，使用 YOLO 检测车辆，通过 DeepOCSORT（DeepSORT 的改进版本）在帧间跟踪目标，并通过基于 WebSocket 的接口可视化结果。</p>]]></description>
+</item>
+</channel>
+</rss>

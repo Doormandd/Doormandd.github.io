@@ -1,0 +1,17 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>DeepSORT - Tag - Rui Ding</title>
+        <link>https://Doormandd.github.io/tags/deepsort/</link>
+        <description>DeepSORT - Tag - Rui Ding</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>dr028118@outlook.com (Rui Ding)</managingEditor>
+            <webMaster>dr028118@outlook.com (Rui Ding)</webMaster><lastBuildDate>Sun, 12 Oct 2025 20:09:10 &#43;0800</lastBuildDate><atom:link href="https://Doormandd.github.io/tags/deepsort/" rel="self" type="application/rss+xml" /><item>
+    <title>YOLO&#43;DeepSORT&#43;Hunyuan3D Real-time Drone Object Tracking Project</title>
+    <link>https://Doormandd.github.io/posts/yolo-deepsort-hunyuan3d-drone-tracking/</link>
+    <pubDate>Sun, 12 Oct 2025 20:09:10 &#43;0800</pubDate>
+    <author>Rui Ding</author>
+    <guid>https://Doormandd.github.io/posts/yolo-deepsort-hunyuan3d-drone-tracking/</guid>
+    <description><![CDATA[<h2 id="project-overview">Project Overview</h2>
+<p>This project implements a real-time drone object tracking system that combines multiple state-of-the-art computer vision techniques. The system processes video frames from drones in real-time, detects vehicles using YOLO, tracks them across frames using DeepOCSORT (an improved version of DeepSORT), and visualizes results through a WebSocket-based interface.</p>]]></description>
+</item>
+</channel>
+</rss>

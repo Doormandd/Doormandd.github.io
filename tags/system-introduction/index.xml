@@ -1,0 +1,16 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>System Introduction - Tag - Rui Ding</title>
+        <link>https://Doormandd.github.io/tags/system-introduction/</link>
+        <description>System Introduction - Tag - Rui Ding</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>dr028118@outlook.com (Rui Ding)</managingEditor>
+            <webMaster>dr028118@outlook.com (Rui Ding)</webMaster><lastBuildDate>Fri, 06 Jun 2025 00:00:00 &#43;0800</lastBuildDate><atom:link href="https://Doormandd.github.io/tags/system-introduction/" rel="self" type="application/rss+xml" /><item>
+    <title>Vibe Coding Basics</title>
+    <link>https://Doormandd.github.io/posts/vibe-coding-basics/</link>
+    <pubDate>Fri, 06 Jun 2025 00:00:00 &#43;0800</pubDate>
+    <author>Rui Ding</author>
+    <guid>https://Doormandd.github.io/posts/vibe-coding-basics/</guid>
+    <description><![CDATA[<p>Vibe Coding is an innovative technical concept dedicated to providing users with efficient, intelligent real-time monitoring and visualization solutions. This article introduces the core concepts and basic architecture of Vibe Coding.</p>]]></description>
+</item>
+</channel>
+</rss>

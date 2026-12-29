@@ -1,0 +1,17 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Path Planning - Tag - Rui Ding</title>
+        <link>https://Doormandd.github.io/tags/path-planning/</link>
+        <description>Path Planning - Tag - Rui Ding</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>dr028118@outlook.com (Rui Ding)</managingEditor>
+            <webMaster>dr028118@outlook.com (Rui Ding)</webMaster><lastBuildDate>Sat, 09 Mar 2024 00:00:00 &#43;0800</lastBuildDate><atom:link href="https://Doormandd.github.io/tags/path-planning/" rel="self" type="application/rss+xml" /><item>
+    <title>Ara Coverage Flight Path: CesiumJS-based UAV Flight Path Planning Tool</title>
+    <link>https://Doormandd.github.io/posts/ara-coverage-flight-path/</link>
+    <pubDate>Sat, 09 Mar 2024 00:00:00 &#43;0800</pubDate>
+    <author>Rui Ding</author>
+    <guid>https://Doormandd.github.io/posts/ara-coverage-flight-path/</guid>
+    <description><![CDATA[<h2 id="project-overview">Project Overview</h2>
+<p>Ara Coverage Flight Path is a web-based UAV flight path planning tool developed with CesiumJS. It provides an intuitive visualization interface to help users quickly plan efficient flight paths for various aerial photogrammetry and remote sensing applications.</p>]]></description>
+</item>
+</channel>
+</rss>

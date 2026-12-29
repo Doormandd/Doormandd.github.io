@@ -1,0 +1,17 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>CesiumJS - 标签 - 丁瑞</title>
+        <link>https://Doormandd.github.io/zh-cn/tags/cesiumjs/</link>
+        <description>CesiumJS - 标签 - 丁瑞</description>
+        <generator>Hugo -- gohugo.io</generator><language>zh-cn</language><managingEditor>dr028118@outlook.com (Rui Ding)</managingEditor>
+            <webMaster>dr028118@outlook.com (Rui Ding)</webMaster><lastBuildDate>Sat, 09 Mar 2024 00:00:00 &#43;0800</lastBuildDate><atom:link href="https://Doormandd.github.io/zh-cn/tags/cesiumjs/" rel="self" type="application/rss+xml" /><item>
+    <title>Ara Coverage Flight Path：基于CesiumJS的无人机航测路径规划工具</title>
+    <link>https://Doormandd.github.io/zh-cn/posts/ara-coverage-flight-path/</link>
+    <pubDate>Sat, 09 Mar 2024 00:00:00 &#43;0800</pubDate>
+    <author>Rui Ding</author>
+    <guid>https://Doormandd.github.io/zh-cn/posts/ara-coverage-flight-path/</guid>
+    <description><![CDATA[<h2 id="项目概述">项目概述</h2>
+<p>Ara Coverage Flight Path 是一款基于 CesiumJS 开发的 Web 端无人机航测路径规划工具。它提供了直观的可视化界面，帮助用户快速规划高效的飞行路径，适用于各种航空摄影测量和遥感应用场景。</p>]]></description>
+</item>
+</channel>
+</rss>
